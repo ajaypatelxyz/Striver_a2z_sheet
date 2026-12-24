@@ -279,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/ajaypatelxyz/Striver_a2z_sheet/tree/master/0062-unique-paths) |
 | [0096-unique-binary-search-trees](https://github.com/ajaypatelxyz/Striver_a2z_sheet/tree/master/0096-unique-binary-search-trees) |
 | [0292-nim-game](https://github.com/ajaypatelxyz/Striver_a2z_sheet/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/ajaypatelxyz/Striver_a2z_sheet/tree/master/0319-bulb-switcher) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/ajaypatelxyz/Striver_a2z_sheet/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ajaypatelxyz/Striver_a2z_sheet/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ajaypatelxyz/Striver_a2z_sheet/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -811,6 +812,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/ajaypatelxyz/Striver_a2z_sheet/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/ajaypatelxyz/Striver_a2z_sheet/tree/master/0319-bulb-switcher) |
 ## Impartial Game
 |  |
 | ------- |
