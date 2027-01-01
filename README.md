@@ -628,6 +628,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/ajaypatelxyz/Striver_a2z_sheet/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/ajaypatelxyz/Striver_a2z_sheet/tree/master/0300-longest-increasing-subsequence) |
 | [0374-guess-number-higher-or-lower](https://github.com/ajaypatelxyz/Striver_a2z_sheet/tree/master/0374-guess-number-higher-or-lower) |
 | [0410-split-array-largest-sum](https://github.com/ajaypatelxyz/Striver_a2z_sheet/tree/master/0410-split-array-largest-sum) |
@@ -749,6 +750,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/ajaypatelxyz/Striver_a2z_sheet/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/ajaypatelxyz/Striver_a2z_sheet/tree/master/0374-guess-number-higher-or-lower) |
 ## Counting Sort
 |  |
